@@ -1,4 +1,4 @@
-![custas](https://github.com/atlakami/atlakami/blob/main/banner.png?raw=true)
+![custas](https://github.com/atlakami/atlakami/blob/main/custah.png?raw=true)
 
 ### about
 hi! i'm oli (or atlakami), i'm from the uk and i'm 14!
